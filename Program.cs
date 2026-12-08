@@ -80,6 +80,7 @@ namespace Exercicio3
                         break;
 
                     default:
+
                         Console.WriteLine("\nOpção inválida!");
                         break;
                 }
